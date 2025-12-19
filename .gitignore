@@ -1,0 +1,27 @@
+node_modules/
+.env
+auth_info_baileys/
+sessions/
+*.log
+.DS_Store
+dist/
+build/
+
+# Excel files (data)
+data/excel/
+*.xlsx
+*.xls
+
+# Temporary files
+temp/
+tmp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
